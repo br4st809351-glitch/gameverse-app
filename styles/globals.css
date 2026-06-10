@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #0A0E27 0%, #1A1F3A 100%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Neon Glow Effects */
+.neon-glow {
+  text-shadow: 
+    0 0 10px #00D9FF,
+    0 0 20px #B700FF,
+    0 0 30px #FFD700,
+    0 0 40px #B700FF;
+}
+
+.neon-glow-sm {
+  text-shadow: 
+    0 0 5px #00D9FF,
+    0 0 10px #B700FF;
+}
+
+.glow-box {
+  box-shadow: 
+    0 0 20px rgba(0, 217, 255, 0.3),
+    0 0 40px rgba(183, 0, 255, 0.2),
+    inset 0 0 20px rgba(255, 215, 0, 0.05);
+}
+
+.glow-box-hover:hover {
+  box-shadow: 
+    0 0 30px rgba(0, 217, 255, 0.5),
+    0 0 60px rgba(183, 0, 255, 0.4),
+    inset 0 0 20px rgba(255, 215, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.border-neon {
+  border: 2px solid #00D9FF;
+  box-shadow: inset 0 0 10px rgba(0, 217, 255, 0.2);
+}
+
+.border-neon-purple {
+  border: 2px solid #B700FF;
+  box-shadow: inset 0 0 10px rgba(183, 0, 255, 0.2);
+}
+
+/* Button Styles */
+.btn-primary {
+  background: linear-gradient(135deg, #00D9FF 0%, #B700FF 100%);
+  color: white;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.6), 0 0 40px rgba(183, 0, 255, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #00D9FF;
+  color: #00D9FF;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(0, 217, 255, 0.1);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+}
+
+/* Animated Background */
+.animated-bg {
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(183, 0, 255, 0.1) 0%, transparent 50%),
+    linear-gradient(135deg, #0A0E27 0%, #1A1F3A 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  pointer-events: none;
+}
+
+.floating-particle {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0E27;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #00D9FF, #B700FF);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #B700FF, #00D9FF);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  .btn-primary {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .btn-secondary {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}
